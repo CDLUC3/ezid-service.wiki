@@ -1,8 +1,8 @@
 # 2019 Roadmap
 
 In 2019 we are focused on 6 strategic goals, with key activities within each strategic area. 
-Each strategic goal has its own label in Github. Issues are associated with one or more goal accordingly.
-Most key activities are represented in Github as milestones. Use the links below to view issues associated with each milestone.
+* Each strategic goal has its own label in Github. Issues are associated with corresponding goals.
+* Most key activities are represented in Github as milestones. Use the links below to view issues associated with each milestone.
 
 ## Strategic goal #1. Update EZID infrastructure
 **Key activities:**
