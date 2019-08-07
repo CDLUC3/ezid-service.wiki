@@ -11,7 +11,8 @@ In 2019 we are focused on 6 strategic goals, with key activities within each str
 3. [Update and streamline shoulder management procedures](https://github.com/CDLUC3/ezid-service/milestone/4)
 4. [Upgrade EZID software (Python, Linux, Apache, Django)](https://github.com/CDLUC3/ezid-service/milestone/3)
 5. [Explore resolution options within EZID](https://github.com/CDLUC3/ezid-service/milestone/1)
-6. [Explore splitting EZID into UC/non-UC instances](https://github.com/CDLUC3/ezid-service/milestone/10)
+6. [Explore splitting off EZID minter]
+7. [Explore splitting EZID into UC/non-UC instances](https://github.com/CDLUC3/ezid-service/milestone/10)
 
 
 ## Strategic goal #2. Improve service operations
