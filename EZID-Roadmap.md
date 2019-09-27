@@ -17,10 +17,10 @@ In 2019 we are focused on 6 strategic goals, with key activities within each str
 
 ## Strategic goal #2. Improve service operations
 **Key activities:**
-1.  Make client tools available on Github
-2. [Ensure that we have training for N2T backup operations](https://github.com/CDLUC3/ezid-service/milestone/7)
+1. ~**COMPLETED** Make client tools available on Github~ 
+2. ~**COMPLETED** [Ensure that we have training for N2T backup operations](https://github.com/CDLUC3/ezid-service/milestone/7)~
 3. [Update troubleshooting/notification procedures](https://github.com/CDLUC3/ezid-service/milestone/14)
-4. [Move ticketing from Footprints to Freshdesk](https://github.com/CDLUC3/ezid-service/milestone/8)
+4. ~**COMPLETED** [Move ticketing from Footprints to Freshdesk](https://github.com/CDLUC3/ezid-service/milestone/8)~
 5. [Update billing procedures and records](https://github.com/CDLUC3/ezid-service/milestone/11)
 6. [Update internal documentation for CDL](https://github.com/CDLUC3/ezid-service/milestone/12)
 7. [Update service guidelines & policies](https://github.com/CDLUC3/ezid-service/milestone/13)
