@@ -6,13 +6,13 @@ In 2019-2020 we are focused on 6 strategic goals, with key activities within eac
 
 ## Strategic goal #1. Update EZID infrastructure
 **Key activities:**
-1. [Complete account transfers & clean-up](https://github.com/CDLUC3/ezid-service/milestone/6)
-2. [Update UI](https://github.com/CDLUC3/ezid-service/milestone/5)
-3. [Update and streamline shoulder management procedures](https://github.com/CDLUC3/ezid-service/milestone/4)
-4. [Upgrade EZID software (Python, Linux, Apache, Django)](https://github.com/CDLUC3/ezid-service/milestone/3)
-5. [Explore resolution options within EZID](https://github.com/CDLUC3/ezid-service/milestone/1)
-6. [Explore splitting off EZID minter]
-7. [Explore splitting EZID into UC/non-UC instances](https://github.com/CDLUC3/ezid-service/milestone/10)
+1. Complete account transfers & clean-up
+2. Update UI
+3. Update and streamline shoulder management procedures
+4. Upgrade EZID software (Python, Linux, Apache, Django)
+5. Explore resolution options within EZID
+6. Explore splitting off EZID minter
+7. Explore splitting EZID into UC/non-UC instances
 
 
 ## Strategic goal #2. Improve service operations
