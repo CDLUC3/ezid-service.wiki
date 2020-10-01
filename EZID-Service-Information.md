@@ -4,8 +4,4 @@
 * [API documentation](https://ezid.cdlib.org/doc/apidoc.html)
 * [Client tools](https://github.com/CDLUC3/ezid-client-tools)
 
-## Quick links for UC/CDL users
-* Account request form (_coming soon_)
-* Liaison resources (_coming soon_)
-
 
